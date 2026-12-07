@@ -14,23 +14,35 @@ Everything runs on your machine.
 ## Quick start
 
 You need `ffmpeg`, [uv](https://docs.astral.sh/uv/), and an Apple Silicon or CUDA machine.
-Clone the builder next to this repo:
+
+```bash
+uv sync
+```
+
+```bash
+uv run audiobook-build example --speakers --album "The Last Ferry" --author "Example"
+```
+
+The MP3 appears in `example/audiobook/`. The first build downloads the speech model.
+
+## Built on audiobook_tts
+
+The building is done by [audiobook_tts](https://github.com/rhedak/audiobook_tts), by the same author.
+`uv sync` installs it. Clone it next to this repo as well to get the helpers that make the process smoother:
 
 ```bash
 git clone https://github.com/rhedak/audiobook_tts.git ../audiobook_tts
 ```
 
-```bash
-cd ../audiobook_tts && uv sync --extra omnivoice --extra heteronyms
-```
-
-Then, from `audiobook_tts`, build the example:
-
-```bash
-.venv/bin/audiobook-build ../malfoid-audiobook-kit/example --speakers --album "The Last Ferry" --author "Example"
-```
-
-The MP3 appears in `example/audiobook/`.
+- [`scripts/tag_speakers.py`](https://github.com/rhedak/audiobook_tts/blob/main/scripts/tag_speakers.py):
+  turns a short list of speaker changes into a tagged chapter.
+- [`scripts/check_dialogue_tags.py`](https://github.com/rhedak/audiobook_tts/blob/main/scripts/check_dialogue_tags.py):
+  finds dialogue left in the wrong voice.
+- [`create-audiobook`](https://github.com/rhedak/audiobook_tts/blob/main/.claude/skills/create-audiobook/SKILL.md) and
+  [`audiobook-speakers`](https://github.com/rhedak/audiobook_tts/blob/main/.claude/skills/audiobook-speakers/SKILL.md):
+  skills that let a coding agent such as Claude Code walk you through the whole book.
+- [Web app](https://rhedak.github.io/audiobook_tts/): a browser version with no install. It uses
+  Microsoft's online voices, not the voices in this kit.
 
 ## About the voices
 

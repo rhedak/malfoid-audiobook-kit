@@ -1,0 +1,21 @@
+[project]
+name = "malfoid-audiobook-kit"
+version = "0.1.0"
+description = "Make multi-voice audiobooks and chapter videos from Markdown, with ready-made synthetic voices"
+readme = "README.md"
+authors = [{ name = "rhedak" }]
+requires-python = ">=3.12"
+dependencies = [
+    "audiobook-tts[omnivoice,heteronyms]",
+]
+
+[project.urls]
+Repository = "https://github.com/rhedak/malfoid-audiobook-kit"
+audiobook_tts = "https://github.com/rhedak/audiobook_tts"
+
+# A folder of docs, voices and scripts, not an installable package.
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+audiobook-tts = { git = "https://github.com/rhedak/audiobook_tts" }

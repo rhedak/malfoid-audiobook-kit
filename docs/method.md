@@ -1,7 +1,8 @@
 # Method
 
-Setup is in the main README. Commands marked "from audiobook_tts" run in that repo.
-`<story>` is the path to your story folder.
+Setup is in the main README. Run the commands from this repo; `<story>` is the path to your story folder.
+The two tagging scripts come from a clone of [audiobook_tts](https://github.com/rhedak/audiobook_tts)
+next to this repo.
 
 ## 1. Story folder
 
@@ -32,14 +33,14 @@ To design a new voice instead, write candidates to `speaker_tags/candidates.json
  "candidates": {"captain_A": {"design": "male, middle-aged, low pitch, british accent", "seed": 1234}}}
 ```
 
-Make the clips, listen, put the winning design and seed in `voices.json`, then lock it (from audiobook_tts):
+Make the clips, listen, put the winning design and seed in `voices.json`, then lock it:
 
 ```bash
-.venv/bin/audiobook-build <story> --samples
+uv run audiobook-build <story> --samples
 ```
 
 ```bash
-.venv/bin/audiobook-build <story> --clone-voices
+uv run audiobook-build <story> --clone-voices
 ```
 
 Always lock voices. An unlocked design drifts between paragraphs.
@@ -56,22 +57,20 @@ An ops file lists each place where the speaker changes:
 `at` must match the chapter text exactly; add `"n": 2` for the second match. A tag carries on
 until the next one, so switch back to `Narrator` after each speech.
 
-From audiobook_tts:
-
 ```bash
-.venv/bin/python scripts/tag_speakers.py <story>/chapters/ch01_title.md <story>/speaker_tags/ops/ch01.json <story>/speaker_tags/ch01_title.md
+uv run python ../audiobook_tts/scripts/tag_speakers.py <story>/chapters/ch01_title.md <story>/speaker_tags/ops/ch01.json <story>/speaker_tags/ch01_title.md
 ```
 
 Then check for dialogue left with the narrator:
 
 ```bash
-.venv/bin/python scripts/check_dialogue_tags.py <story>
+uv run python ../audiobook_tts/scripts/check_dialogue_tags.py <story>
 ```
 
 ## 4. Build the audio
 
 ```bash
-.venv/bin/audiobook-build <story> --speakers --chapter 1 --album "Title" --author "Name"
+uv run audiobook-build <story> --speakers --chapter 1 --album "Title" --author "Name"
 ```
 
 Listen to the first chapter before building the rest. Use `--force` to replace an MP3.
@@ -87,10 +86,10 @@ Write `anchors.json`, in story order, with a short phrase that occurs exactly on
 [{"image": "images/chapter01/image01.png", "after": "disappeared into it"}]
 ```
 
-Estimate the switch times (from this repo, using the builder's Python):
+Estimate the switch times:
 
 ```bash
-../audiobook_tts/.venv/bin/python tools/estimate_switches.py <story>/chapters/ch01_title.md anchors.json --audio <story>/audiobook/ch01_title.mp3
+uv run python tools/estimate_switches.py <story>/chapters/ch01_title.md anchors.json --audio <story>/audiobook/ch01_title.mp3
 ```
 
 Put the result in `<story>/video/ch01.json`:

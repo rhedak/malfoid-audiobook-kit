@@ -21,8 +21,8 @@ Options:
                   spoken heading). Default 0.
     --text-end    seconds where the text ends. Default: the MP3 length.
     --skip-first  leave out the first planned line (the spoken chapter heading).
-Needs the audiobook_tts package for the text planner. Its src folder comes from
-AUDIOBOOK_TTS_SRC, or else from a sibling checkout: <parent of this repo>/audiobook_tts/src.
+Needs the audiobook_tts package for the text planner (installed by `uv sync`). Set
+AUDIOBOOK_TTS_SRC to use another checkout's src folder instead.
 Each anchor phrase must occur exactly once in the chapter text; otherwise the script stops.
 """
 import argparse
@@ -31,12 +31,12 @@ import os
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[1]
-SRC = os.environ.get("AUDIOBOOK_TTS_SRC") or str(REPO.parent / "audiobook_tts" / "src")
+SRC = os.environ.get("AUDIOBOOK_TTS_SRC")
 
 
 def spoken_text(md_path: Path, skip_first: bool) -> str:
-    sys.path.insert(0, SRC)
+    if SRC:
+        sys.path.insert(0, SRC)
     from audiobook_tts.build import plan_utterances  # noqa: E402
 
     lines = [getattr(u, "text", u) for u in plan_utterances(md_path.read_text())]
