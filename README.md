@@ -6,7 +6,7 @@ Everything runs on your machine.
 ## What is in here
 
 - `docs/method.md`: the whole process, step by step.
-- `voices/`: 90 ready-made synthetic voices, each with a sample clip. See `voices/README.md`.
+- `voices/`: 104 ready-made synthetic voices, each with a sample clip. See `voices/README.md`.
 - `example/`: a tiny original story, tagged and ready to build.
 - `samples/`: what the example sounds like.
 - `tools/`: estimate image switch times and render a chapter video.

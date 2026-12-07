@@ -24,6 +24,11 @@
     "seed": 1234,
     "text": "Pale gold, said Blaise Zabini. I will say this for you, Malfoy. You matched your own hair."
   },
+  "Boa": {
+    "design": "male, elderly, low pitch, whisper",
+    "seed": 21,
+    "text": "Thanksss, amigo."
+  },
   "Cedric": {
     "design": "male, young adult, moderate pitch, british accent",
     "seed": 1234,
@@ -49,10 +54,20 @@
     "seed": 42,
     "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
   },
+  "Crowd": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 7,
+    "text": "It's over! He's finally gone!"
+  },
   "Daphne": {
     "design": "female, young adult, moderate pitch, british accent",
     "seed": 1234,
     "text": "Millicent says you beat Draconia Malfoy at chess in first year. Is it true?"
+  },
+  "Daphne v2": {
+    "design": "female, teenager, low pitch, british accent",
+    "seed": 7,
+    "text": "Happy birthday, Draconia. May I join you two?"
   },
   "Dean Thomas": {
     "design": "male, teenager, moderate pitch, british accent",
@@ -114,6 +129,11 @@
     "seed": 1234,
     "text": "You look like a sofa, Ron. Kindly, of course, and with great affection."
   },
+  "Fudge": {
+    "design": "male, middle-aged, moderate pitch, british accent",
+    "seed": 7,
+    "text": "Terrible business. Terrible, what they made you do."
+  },
   "George": {
     "design": "male, young adult, moderate pitch, british accent",
     "seed": 1234,
@@ -168,6 +188,11 @@
     "design": "female, child, moderate pitch, british accent",
     "seed": 42,
     "text": "Harry, no! Madam Hooch told us not to move! You'll get us all into trouble!"
+  },
+  "Hotel Owner": {
+    "design": "female, elderly, low pitch, british accent",
+    "seed": 9,
+    "text": "'Scuse me, is one of you Mr H. Potter? I've got about a hundred of these at the front desk."
   },
   "Hufflepuff Boy": {
     "design": "male, teenager, high pitch, british accent",
@@ -304,6 +329,16 @@
     "seed": 1234,
     "text": "I'm always kind. To people who deserve it."
   },
+  "Narrator v2": {
+    "design": "female, middle-aged, low pitch, british accent",
+    "seed": 7,
+    "text": "Malfoy Manor, Wiltshire. The same night. By morning, the Malfoys would be a family with nothing to hide."
+  },
+  "Narrator v3": {
+    "design": "male, middle-aged, moderate pitch, british accent",
+    "seed": 7,
+    "text": "Malfoy Manor, Wiltshire. The same night. By morning, the Malfoys would be a family with nothing to hide."
+  },
   "Neville": {
     "design": "male, teenager, moderate pitch, british accent",
     "seed": 1234,
@@ -323,6 +358,16 @@
     "design": "female, teenager, high pitch, british accent",
     "seed": 1234,
     "text": "Do you think he was looking at me?"
+  },
+  "Pettigrew": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 9,
+    "text": "Lucius! Thank goodness. Thank goodness it's you. You have to hide me. Please, he'd have wanted you to protect me!"
+  },
+  "Petunia": {
+    "design": "female, middle-aged, high pitch, british accent",
+    "seed": 7,
+    "text": "How could they possibly know where he sleeps? Vernon, are they watching the house?"
   },
   "Portrait Beside": {
     "design": "female, middle-aged, low pitch, british accent",
@@ -409,6 +454,11 @@
     "seed": 1234,
     "text": "You're mad. Then sit on the end of the bed and quiz me on openings until two."
   },
+  "Tutor": {
+    "design": "female, middle-aged, low pitch, british accent",
+    "seed": 21,
+    "text": "Spine. Shoulders. Chin. A Malfoy does not slouch. A Malfoy does not take tea with the help."
+  },
   "Twycross": {
     "design": "male, middle-aged, high pitch, british accent",
     "seed": 7,
@@ -423,6 +473,11 @@
     "design": "male, young adult, low pitch, british accent",
     "seed": 7,
     "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Vernon": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 7,
+    "text": "Ridiculous. Absolutely ridiculous."
   },
   "Vivienne": {
     "design": "female, teenager, low pitch, british accent",
@@ -448,5 +503,20 @@
     "design": "male, middle-aged, moderate pitch, british accent",
     "seed": 1234,
     "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Young Crabbe": {
+    "design": "male, child, low pitch, british accent",
+    "seed": 3,
+    "text": "Are you going to eat that?"
+  },
+  "Young Draconia": {
+    "design": "female, child, moderate pitch, british accent",
+    "seed": 7,
+    "text": "Another cup, Mr Dobby? Pansy! That's the Statute of Secrecy. It won't happen again, Father."
+  },
+  "Young Pansy": {
+    "design": "female, child, high pitch, british accent",
+    "seed": 9,
+    "text": "I heard you've never flown on a broom before. Come on. Dare you. Not so high, you'll get me in trouble!"
   }
 }
