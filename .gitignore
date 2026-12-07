@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+audiobook/
+speaker_tags/samples/
+*.wav
+*.mp4
+*.mp3
+!voices/samples/*.mp3
+!samples/*.mp3

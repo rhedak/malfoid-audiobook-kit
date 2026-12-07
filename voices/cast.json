@@ -1,0 +1,452 @@
+{
+  "Abraxas": {
+    "design": "male, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "He looked at the baby. A girl, he said. Well. You're young. Try again."
+  },
+  "Alys": {
+    "design": "female, teenager, low pitch, british accent",
+    "seed": 42,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Amos Diggory": {
+    "design": "male, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "That's Lucius Malfoy's girl. He leaned on half my department over that hippogriff."
+  },
+  "Bellatrix": {
+    "design": "female, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Blaise": {
+    "design": "male, young adult, low pitch, british accent",
+    "seed": 1234,
+    "text": "Pale gold, said Blaise Zabini. I will say this for you, Malfoy. You matched your own hair."
+  },
+  "Cedric": {
+    "design": "male, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "He's fourteen. That's not how we play. Take them off."
+  },
+  "Centaur": {
+    "design": "male, young adult, moderate pitch, british accent",
+    "seed": 42,
+    "text": "You are the Potter boy. The Forest is not safe tonight, and least of all for you."
+  },
+  "Cho": {
+    "design": "female, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "I said I was going with you, Cedric. Obviously."
+  },
+  "Colette": {
+    "design": "female, young adult, moderate pitch, british accent",
+    "seed": 7,
+    "text": "Everybody stares at Fleur. Nobody ever shouts at her. I will come, it was the best thing I have seen."
+  },
+  "Cormac McLaggen": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 42,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Daphne": {
+    "design": "female, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Millicent says you beat Draconia Malfoy at chess in first year. Is it true?"
+  },
+  "Dean Thomas": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 7,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Dobby": {
+    "design": "male, elderly, high pitch, british accent",
+    "seed": 42,
+    "text": "Miss Draconia? Dobby is coming to find miss!"
+  },
+  "Dolohov": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Draconia": {
+    "design": "female, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Draconia Malfoy was eleven years old, and in all eleven of those years, nobody had ever told her no."
+  },
+  "Dressmaker": {
+    "design": "female, elderly, low pitch, british accent",
+    "seed": 42,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Dudley": {
+    "design": "male, teenager, low pitch, british accent",
+    "seed": 1234,
+    "text": "What is that? Some girl give you that?"
+  },
+  "Dumbledore": {
+    "design": "male, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "Prefects. Leed your houses back to the dormitories. At once."
+  },
+  "Ernie": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Slytherins are giving them out. At the top of the kitchen corridor. Free."
+  },
+  "Fifth-Year": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "A Parselmouth, in Gryffindor. What a waste, really."
+  },
+  "Filch": {
+    "design": "male, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "Who's that? Who's up there?"
+  },
+  "Fourth-Year Girl": {
+    "design": "female, teenager, high pitch, american accent",
+    "seed": 1234,
+    "text": "He carried her like a bride. I've never seen anything like it."
+  },
+  "Fred": {
+    "design": "male, teenager, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "You look like a sofa, Ron. Kindly, of course, and with great affection."
+  },
+  "George": {
+    "design": "male, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Mistletoe. Last meeting of term. She kissed him."
+  },
+  "Ginny": {
+    "design": "female, teenager, low pitch, british accent",
+    "seed": 7,
+    "text": "Nice hair. It's never like this."
+  },
+  "Gran": {
+    "design": "female, elderly, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Greta": {
+    "design": "female, child, low pitch, british accent",
+    "seed": 1234,
+    "text": "Greta was thinking. Your shoelace is undone."
+  },
+  "Hagrid": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 42,
+    "text": "Yeh've done wrong, an' now yeh pay fer it. Or yeh can go back up ter the castle."
+  },
+  "Hannah": {
+    "design": "female, teenager, high pitch, british accent",
+    "seed": 1234,
+    "text": "It's only a joke, honestly."
+  },
+  "Harper": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 42,
+    "text": "Again. That loop is bigger. She said neatly, Selwyn."
+  },
+  "Harry": {
+    "design": "male, child, high pitch, british accent",
+    "seed": 99,
+    "text": "The compartment went very quiet. I think I can work out which company's better on my own. Thanks."
+  },
+  "Head Boy": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 1234,
+    "text": "Silence! Go to sleep, all of you, this instant."
+  },
+  "Healer": {
+    "design": "female, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Then she put a bundle into his arms. A daughter, Mr. Malfoy."
+  },
+  "Hermione": {
+    "design": "female, child, moderate pitch, british accent",
+    "seed": 42,
+    "text": "Harry, no! Madam Hooch told us not to move! You'll get us all into trouble!"
+  },
+  "Hufflepuff Boy": {
+    "design": "male, teenager, high pitch, british accent",
+    "seed": 42,
+    "text": "W-what? I didn't mean anything by it, honestly."
+  },
+  "Karkaroff": {
+    "design": "male, elderly, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "Panic? Severus, you feel it as well as I do. It grows darker every week."
+  },
+  "Kreacher": {
+    "design": "male, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "Master is a blood traitor and a disgrace, and he is putting tinsel on Kreacher's grandmother."
+  },
+  "Lavender Brown": {
+    "design": "female, young adult, high pitch, british accent",
+    "seed": 42,
+    "text": "Ooh. Ron, is that from a girl? Bisous, that means kisses."
+  },
+  "Leanne": {
+    "design": "female, young adult, low pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Lockhart": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 1234,
+    "text": "Pair up! Everyone find a partner! On the count of three, bow to your partners."
+  },
+  "Lord Voldemort": {
+    "design": "male, middle-aged, high pitch, british accent",
+    "seed": 1234,
+    "text": "Ah. So this is Lucius's daughter. Come down, child, where I can see you."
+  },
+  "Lucius": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "You'll meet a great many people this year. Most of them won't matter."
+  },
+  "Luna": {
+    "design": "female, teenager, very high pitch, british accent",
+    "seed": 1234,
+    "text": "Somebody's borrowing them. They usually bring things back by Friday."
+  },
+  "Lupin": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "A boggart. Nobody knows what a boggart looks like when it's alone in the dark."
+  },
+  "Madam Hooch": {
+    "design": "female, middle-aged, high pitch, american accent",
+    "seed": 1234,
+    "text": "Right hand over your broom. And say up! Nobody moves."
+  },
+  "Madam Malkin": {
+    "design": "female, middle-aged, high pitch, british accent",
+    "seed": 1234,
+    "text": "All done, dear!"
+  },
+  "Madam Pince": {
+    "design": "female, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "Out. I don't care if you're a prefect, Miss Granger."
+  },
+  "Madam Pomfrey": {
+    "design": "female, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Bed, Mr Diggory. You need to lie still and rest."
+  },
+  "Marcus Flint": {
+    "design": "male, young adult, low pitch, british accent",
+    "seed": 1234,
+    "text": "Oh dear. Looks like you'll have to come back later, Wood."
+  },
+  "McGonagall": {
+    "design": "female, middle-aged, low pitch, british accent",
+    "seed": 42,
+    "text": "Good, Miss Malfoy. Very good."
+  },
+  "Millicent": {
+    "design": "female, teenager, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "He hasn't got a form. His aunt and uncle wouldn't sign it."
+  },
+  "Ministry": {
+    "design": "male, middle-aged, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "It will go with the girl, presumably, said the man. Whoever gets her."
+  },
+  "Montague": {
+    "design": "male, young adult, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Good date, Malfoy? Did he cry? Did he make you hold his cactus?"
+  },
+  "Moody": {
+    "design": "male, elderly, low pitch, american accent",
+    "seed": 1234,
+    "text": "A wand at a boy's back! Of all the gutless tricks! Let's see how you like being thrown about!"
+  },
+  "Mr Borgin": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 7,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Mr Crabbe": {
+    "design": "male, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "And what do we call them, Vivi?"
+  },
+  "Mrs Diggory": {
+    "design": "female, middle-aged, high pitch, british accent",
+    "seed": 1234,
+    "text": "That girl has been watching this door since we came in."
+  },
+  "Mrs Weasley": {
+    "design": "female, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Fred. George. Get that off the table this minute."
+  },
+  "Myrtle": {
+    "design": "female, teenager, high pitch, british accent",
+    "seed": 1234,
+    "text": "Have you come to throw something at me? I cry all the time."
+  },
+  "Narcissa": {
+    "design": "female, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "You will be kind to the other girls at school, won't you?"
+  },
+  "Narrator": {
+    "design": "female, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "I'm always kind. To people who deserve it."
+  },
+  "Neville": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Sorry. It's the pus. It takes your skin off, if it isn't mixed with water first."
+  },
+  "Nott": {
+    "design": "male, elderly, low pitch, british accent",
+    "seed": 1234,
+    "text": "Charming manners, he said to her father. And she'll be a beauty."
+  },
+  "Ollivander": {
+    "design": "male, elderly, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Hawthorn is a strange wood, Miss Malfoy."
+  },
+  "Pansy": {
+    "design": "female, teenager, high pitch, british accent",
+    "seed": 1234,
+    "text": "Do you think he was looking at me?"
+  },
+  "Portrait Beside": {
+    "design": "female, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "Lucius's, said the portrait beside him. The girl."
+  },
+  "Portrait": {
+    "design": "male, elderly, high pitch, british accent, portrait",
+    "seed": 1234,
+    "text": "Whose is that? Ah, said the man in the wig. The last one."
+  },
+  "Postmaster": {
+    "design": "male, elderly, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Don't fret. The owl finds the person. I only need the name."
+  },
+  "Prefect": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Malfoy. Where do you think you're going?"
+  },
+  "Professor Sprout": {
+    "design": "female, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Pairs! They've outgrown their pots again. One to pull, one to pot."
+  },
+  "Professor Tofty": {
+    "design": "male, elderly, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "Never mind, my dear. Very few can, at your age."
+  },
+  "Quirrell": {
+    "design": "male, young adult, high pitch, british accent",
+    "seed": 1234,
+    "text": "Troll... in the dungeons... thought you ought to know."
+  },
+  "Ravenclaw Girl": {
+    "design": "female, teenager, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "So? You will give them back, and you will do it now."
+  },
+  "Ron": {
+    "design": "male, teenager, moderate pitch, british accent",
+    "seed": 42,
+    "text": "They started toward the dungeon stairs. She's mental. Come on, we're late."
+  },
+  "Seamus": {
+    "design": "male, teenager, low pitch, british accent",
+    "seed": 1234,
+    "text": "And at dinner, she told Montague you were the most gallant boy in the school. Montague's face, Harry."
+  },
+  "Selwyn": {
+    "design": "male, young adult, low pitch, british accent",
+    "seed": 42,
+    "text": "Oh, good evening, Malfoy. We were just... I know what you were just."
+  },
+  "Sirius": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "Narcissa's girl. Andromeda was always my favourite cousin. Cissy was the baby."
+  },
+  "Slughorn": {
+    "design": "male, elderly, high pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Snape": {
+    "design": "male, middle-aged, low pitch, british accent",
+    "seed": 1234,
+    "text": "Snape ignored her completely. Clearly, fame isn't everything."
+  },
+  "Theodore": {
+    "design": "male, teenager, low pitch, british accent",
+    "seed": 1234,
+    "text": "He was not punishing you. He was punishing your name."
+  },
+  "Third-Year": {
+    "design": "male, teenager, moderate pitch, american accent",
+    "seed": 1234,
+    "text": "But she's a Weasley. They're pure-blood, aren't they?"
+  },
+  "Tracey Davis": {
+    "design": "female, teenager, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "You're mad. Then sit on the end of the bed and quiz me on openings until two."
+  },
+  "Twycross": {
+    "design": "male, middle-aged, high pitch, british accent",
+    "seed": 7,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Umbridge": {
+    "design": "female, middle-aged, high pitch, british accent",
+    "seed": 1234,
+    "text": "Detention, Mr. Potter. Tomorrow evening. Five o'clock. My office."
+  },
+  "Urquhart": {
+    "design": "male, young adult, low pitch, british accent",
+    "seed": 7,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  },
+  "Vivienne": {
+    "design": "female, teenager, low pitch, british accent",
+    "seed": 1234,
+    "text": "Want a Chocolate Frog?"
+  },
+  "Walburga Black": {
+    "design": "female, elderly, high pitch, british accent",
+    "seed": 1234,
+    "text": "Filth. Filth in the House of my fathers. Half-blood brats rolling on the carpet."
+  },
+  "Warrington": {
+    "design": "male, young adult, low pitch, british accent",
+    "seed": 1234,
+    "text": "So when was the joke? We waited all night, Malfoy. Half this house thought you had a plan."
+  },
+  "Witch": {
+    "design": "female, young adult, high pitch, american accent",
+    "seed": 1234,
+    "text": "What a waste, she said, quite kindly, to the man next to her."
+  },
+  "Yaxley": {
+    "design": "male, middle-aged, moderate pitch, british accent",
+    "seed": 1234,
+    "text": "The storyteller came in on the last of the light. \"Fair question,\" said Gero, who had red the letter twice."
+  }
+}

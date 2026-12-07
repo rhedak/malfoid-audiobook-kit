@@ -1,0 +1,8 @@
+{
+  "engine": "omnivoice",
+  "voices": {
+    "Narrator": {"design": "../voices/Narrator.pt", "seed": 1234},
+    "Mara": {"design": "../voices/Luna.pt", "seed": 1234},
+    "Ferryman": {"design": "../voices/Ollivander.pt", "seed": 1234}
+  }
+}
